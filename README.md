@@ -17,6 +17,7 @@ BuilderIcons is a vector icon font that ships with Roblox. You show an icon by p
   - [Rich Text](#rich-text)
   - [Helper function](#helper-function)
   - [Icon + text on one label](#icon--text-on-one-label)
+- [Usage on a website](#usage-on-a-website)
 - [Notes and caveats](#notes-and-caveats)
 - [Icon reference](#icon-reference)
   - [Social Media](#social-media) (21)
@@ -75,13 +76,13 @@ Type the icon **name** as the text. Pasting the raw Unicode glyph does not work;
 
 ### Regular vs Filled
 
-One font file defines two faces, **BuilderIcons-Regular** and **BuilderIcons-Filled**. According to the community write-up, the Filled face is selected with a **Bold** weight:
+One font file defines two faces. In `BuilderIcons.json`, **Regular** is weight 400 (`BuilderIcons-Regular.ttf`) and **Bold** is weight 700 (`BuilderIcons-Filled.ttf`), so ask for the Bold weight to get the Filled icons:
 
 ```lua
 -- Regular (outline)
 label.FontFace = Font.new("rbxasset://LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/BuilderIcons.json")
 
--- Filled (bold weight) - verify in Studio
+-- Filled (Bold weight)
 label.FontFace = Font.new("rbxasset://LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/BuilderIcons.json", Enum.FontWeight.Bold)
 ```
 
@@ -100,7 +101,7 @@ label.Text = 'Buy now <font family="rbxasset://LuaPackages/Packages/_Index/Build
 local FONT_PATH = "rbxasset://LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/BuilderIcons.json"
 
 local function icon(name: string, filled: boolean?): string
-    local weight = filled and ' weight="bold"' or "" -- Filled face: verify in Studio
+    local weight = filled and ' weight="bold"' or "" -- Filled = bold weight (the Rich Text weight attribute is untested)
     return `<font family="{FONT_PATH}"{weight}>{name}</font>`
 end
 
@@ -117,6 +118,97 @@ label.RichText = true
 label.Text = `{icon("circle-check")} Done`
 ```
 
+## Usage on a website
+
+The same font also works in plain HTML/CSS. Each icon name is a **ligature** inside the font, so you write the name as text and the browser swaps it for the icon, the same idea as Material Icons.
+
+### Font files
+
+Both faces are extracted from Roblox and kept in this repository:
+
+| Style | Weight | File |
+|:--|:--|:--|
+| Regular (outlined) | `400` | [`BuilderIcons-Regular.ttf`](https://github.com/fiangg20/Builder-Icons/raw/refs/heads/main/fonts/ExtraContent/LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/Font/BuilderIcons-Regular.ttf) |
+| Filled | `700` (bold) | [`BuilderIcons-Filled.ttf`](https://github.com/fiangg20/Builder-Icons/raw/refs/heads/main/fonts/ExtraContent/LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/Font/BuilderIcons-Filled.ttf) |
+
+This is the same mapping Roblox uses: **Regular is weight 400, Bold is the Filled face.**
+
+### 1. Load the font
+
+```css
+@font-face {
+  font-family: "Builder Icons";
+  src: url("https://github.com/fiangg20/Builder-Icons/raw/refs/heads/main/fonts/ExtraContent/LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/Font/BuilderIcons-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Builder Icons";
+  src: url("https://github.com/fiangg20/Builder-Icons/raw/refs/heads/main/fonts/ExtraContent/LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/Font/BuilderIcons-Filled.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+```
+
+> For a real site, **download the two `.ttf` files and host them yourself** (for example in `/fonts/`) and point `url()` at your copy. The GitHub links above are fine for a quick test, but raw GitHub URLs are rate-limited and not meant to be used as a CDN.
+
+### 2. Add an icon class
+
+```css
+.bi {
+  font-family: "Builder Icons";
+  font-weight: 400;          /* Regular */
+  font-style: normal;
+  font-size: 24px;           /* icon size */
+  line-height: 1;
+  display: inline-block;
+  white-space: nowrap;       /* keep hyphenated names on one line */
+  letter-spacing: normal;
+  text-transform: none;      /* uppercase or letter-spacing breaks the ligature */
+  font-feature-settings: "liga";
+  font-variant-ligatures: common-ligatures;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bi-filled { font-weight: 700; }   /* Filled */
+```
+
+### 3. Use it in HTML
+
+```html
+<!-- Regular -->
+<span class="bi" aria-hidden="true">robux</span>
+
+<!-- Filled -->
+<span class="bi bi-filled" aria-hidden="true">heart</span>
+
+<!-- Colored and sized with normal CSS -->
+<span class="bi" style="color:#ff5078; font-size:32px" aria-hidden="true">shopping-cart</span>
+
+<!-- Inside a button, with a text label for screen readers -->
+<button><span class="bi" aria-hidden="true">circle-check</span> Done</button>
+```
+
+Icons are text, so `color`, `font-size`, `text-shadow`, `opacity` and so on all work. Use `aria-hidden="true"` on decorative icons, because a screen reader would otherwise read out the icon name.
+
+### Set an icon with JavaScript
+
+```js
+const el = document.querySelector(".bi");
+el.textContent = "github";           // swap the icon by name
+el.classList.toggle("bi-filled");    // switch Regular <-> Filled
+```
+
+### Website notes
+
+- **Single-letter name.** The `x` icon cannot be a ligature (it would just be the letter x). Use its codepoint instead: `<span class="bi">&#xF21C;</span>`.
+- **Missing icons.** The extracted `.ttf` files do **not** contain 12 of the newest icons from the reference below: `eyedropper`, `speaker-no-lines`, `generic-stick-l-down`, `generic-stick-l-left`, `generic-stick-l-right`, `generic-stick-l-up`, `generic-stick-r-down`, `generic-stick-r-left`, `generic-stick-r-right`, `generic-stick-r-up`, `rectangle-left-pane-chevron-left` and `rectangle-left-pane-chevron-right`. On a website these show as plain text. Re-extract the fonts from a current Roblox install to get them.
+- **Flash of plain text.** Until the font loads, the icon name shows as normal text. `font-display: block` hides it briefly instead. You can also preload the files with `<link rel="preload" as="font" type="font/ttf" crossorigin href="...">`.
+- **Licensing.** BuilderIcons is a Roblox asset. Roblox publishes a separate license for Builder Sans, Builder Extended and Builder Mono, and it does not name the icon font. Check you are allowed to use it on a public site.
+
 ---
 
 ## Notes and caveats
@@ -127,6 +219,7 @@ label.Text = `{icon("circle-check")} Done`
 - **Names are typed, not pasted.** Use the names from the reference below. An undefined character shows a placeholder glyph.
 - **Text filtering.** Some brand icons (for example GitHub, YouTube, Guilded) may not be filtered the way other text is. Do not show them to users who should not see them.
 - **Stability.** If you need a guaranteed-stable result, export the icons as images and upload them yourself.
+- **Newest icons.** 12 icons in the list are missing from the `.ttf` files in this repo (see [Website notes](#website-notes)). They only matter if you load the extracted fonts yourself; Roblox's own font is the source of truth in-game.
 - **Names are verbatim.** A few names contain spelling quirks (`ps-triagle`, `horiztonal-lines-descending-rectangle`, `globe-simplipfied-speech-bubble`). They are listed exactly as they appear in the font, so type them as written.
 
 ---
@@ -440,6 +533,6 @@ Every name below is typed into `Text` as shown (without the backticks).
 
 ## Credits
 
-- Icon names compiled from the BuilderIcons font.
+- Icon names compiled from the BuilderIcons font. The extracted `.ttf` files live in `fonts/` in this repository.
 - BuilderIcons is a Roblox font. This repository is an unofficial reference and is not affiliated with Roblox Corporation.
 - Usage details based on the community DevForum post [Roblox's secret BuilderIcons font and how to use it](https://devforum.roblox.com/t/robloxs-secret-buildericons-font-and-how-to-use-it/4620737).
