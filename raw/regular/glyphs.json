@@ -1,0 +1,5676 @@
+{
+  "font": "BuilderIcons-Regular",
+  "count": 810,
+  "glyphs": [
+    {
+      "name": "glyph00000",
+      "advance": 0,
+      "ligature": false,
+      "char": null,
+      "empty": true
+    },
+    {
+      "name": "3d-cube-arrow-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "5-g-signal-fair",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "5-g-signal-good",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "5-g-signal-poor",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "amazon",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "android",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "apple",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arm-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arm-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-curl-to-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-curl-to-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-curved-path-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-curved-path-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-down-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-large-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-large-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-large-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-large-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-medium-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-medium-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-medium-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-medium-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-progress-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-right-from-portrait-rectangle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-right-to-portrait-rectangle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-rotate-down-dashed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-rotate-right-dashed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-rotate-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-small-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-small-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-small-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-small-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-clockwise-10",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-clockwise-15",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-clockwise-30",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-clockwise-dashed-dot",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-clockwise-dashed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-clockwise",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-counter-clockwise-10",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-counter-clockwise-15",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-counter-clockwise-30",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-spin-counter-clockwise",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-thick-to-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-thick-to-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-up-from-landscape-rectangle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-up-from-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-up-right-from-square",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-wide-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-wide-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-wide-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-wide-short-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-wide-short-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-wide-short-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-wide-short-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-wide-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-winding-down-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-winding-down-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-winding-up-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrow-winding-up-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "arrows-small-directional",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "at-sign",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "audio-wave-dotted-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "backpack",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "beans",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "beard",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "bell-clock",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "bell-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "bell-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "bell",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "belt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "binoculars",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "book-closed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "book-open",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "bookmark",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "bow-tie",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "bug",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "building-bank",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "building-store",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "bullet-flying",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "butterfly-wings",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "calendar-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "calendar-star",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "calendar",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "camera-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "camera-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "caret-small-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "caret-small-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "caret-small-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "caret-small-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chain-link-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chain-link",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chart-four-vertical-bars",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chart-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chart-pie",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chart-scatter-plot",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chart-three-horizontal-bars",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chart-three-vertical-bars",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "check-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "check-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "check",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "checkmark-square",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-condense-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-condensed-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-down-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-left-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-right-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-up-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-large-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-small-down-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-small-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-small-left-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-small-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-small-right-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-small-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-small-up-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "chevron-small-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-arrow-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-arrow-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-arrow-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-arrow-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-british-pound-sign",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-check",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-dashed-person",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-dashed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-dollar-sign",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-face-emoji",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-i",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-line-target-cursor",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-minus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-outline",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-person-three-horizontal-bars-wrapping-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-person",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-play",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-question",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-star",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-three-dots-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-three-dots-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "circle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "clipboard-pencil",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "clock-dashed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "clock-spin-reverse-dashed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "clock-spin-reverse",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "clock",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "clothes-hanger",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "cloud-arrow-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "cloud",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "code",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "compact-makeup-brush",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "compass",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "computer-monitor",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-x-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-x-pin-both",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-x-pin-end",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-x-pin-scale",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-x-pin-start",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-x-scale-both",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-x-scale-end",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-x-scale-pin",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-x-scale-start",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-y-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-y-pin-both",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-y-pin-end",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-y-pin-scale",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-y-pin-start",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-y-scale-both",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-y-scale-end",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-y-scale-pin",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "constrain-y-scale-start",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "controller-with-cog",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "controller",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "corner-radius-bottom-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "corner-radius-bottom-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "corner-radius-top-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "corner-radius-top-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "credit-card",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "crop",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "cross-frame",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "crosshairs-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "crosshairs",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "crown",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "cube-question-mark",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "cube-vertexes",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "cube",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "cursor-stars",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "cursor",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "curved-rectangle-megaphone",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "design-assist",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "diagonal-line-pattern-sticker",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "diagonal-line-pattern",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "diamond-simplified",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "diamond",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "discord",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "disguise-nose-glasses",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "document-circle-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "document-list-heart",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "document-question-mark",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "door-open-arrow-to-bottom-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dot-frame-head-blank",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dot-frame-person-standing",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dot-frame-tshirt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "double-chevron-large-condense-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "double-chevron-large-condensed-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "double-chevron-large-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "double-chevron-large-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "double-chevron-large-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "double-chevron-large-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dress",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dual-arrows-horizontal-text-v-a",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dual-arrows-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dual-arrows-large-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dual-arrows-large-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dual-arrows-to-corners",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dual-arrows-vertical-four-horizontal-lines",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "dual-arrows-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "egg",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "envelope",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "eraser",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ethernet",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "eye-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "eye-with-eyeliner",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "eye",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "eyebrows",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "eyelashes",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "face-winking",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "facebook",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "figma",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "file-box",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "fingerprint",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "fish",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "five-vertical-lines-wave",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "flag",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "flame",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "floppy-disk",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "folder-tabs",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "folder-tilt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "folder",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "fountain-pen-nib",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "four-bars-horizontal-center-aligned",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "four-bars-horizontal-chevron-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "four-bars-horizontal-chevron-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "four-bars-horizontal-justified-aligned",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "four-bars-horizontal-left-aligned",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "four-bars-horizontal-right-aligned",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "four-rectangles-mason-grid",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "four-squares-diamond-grid",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "four-squares-grid",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-bubble-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-bubble-soundwave",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-camera-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-camera",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-collapsed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-corners",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-expanded",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-face",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-person-torso",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-record",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-single-bar-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-small-diamond",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-soundwave",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "frame-video-camera",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "gear",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "generic-dpad",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "gift-box",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "gift-card",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "github",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "glasses",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "globe-detailed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "globe-simplified",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "globe-simplipfied-speech-bubble",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "google",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "grid",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "guilded",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hack-week",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hammer-code",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hand-arrow-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hand-curved-arrow-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hand-dual-arrows",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hand-ellipse",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hand-grip-2x-text",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hand-grip",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hand-half-ellipse",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hand-two-arrows-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hashtag",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hat-fedora",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hat-toque",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "head-blank",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "head-blush",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "head-female",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "head-freckles",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "head-lips",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "head-male",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "headphones-arrow-up-lock",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "headphones-arrow-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "headphones-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "headphones-x-lock",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "headphones-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "headphones",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "heart",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hexagon-binding-complex",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "hexagon-dot",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "horiztonal-lines-descending-rectangle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "house",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "image-circle-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "image-person",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "image-stacked",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "image",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "instagram",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "jacket",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-alt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-apostrophe",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-arrow-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-arrow-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-arrow-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-arrow-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-asterisk",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-backspace",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-caps-lock",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-caret",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-comma",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-command",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-control",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-grave-accent",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-period",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-return",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-shift-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-shift-right-chevron",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-shift",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-space",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key-tab",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "key",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "keyboard",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "lab-beaker",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "language-characters",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "leg-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "leg-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "lightning-bolt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "line-frame-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "line-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "line-segment-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "line-segment-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "line-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "linkedin",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "lips-lipstick-makeup-brush",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "lips",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "lipstick",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "list-bulleted",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "list-numbered",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "location-pin-map",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "location-pin",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "lock-closed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "lollipop",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "luau",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "magnifying-glass-minus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "magnifying-glass-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "magnifying-glass",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "mascara",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "megaphone-cheer",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "megaphone",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "memory-card",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "messenger",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "meta",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "microphone-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "microphone-text-box",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "microphone-triangle-exclamation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "microphone",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "microsoft",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "middle-dot",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "milk",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "minus-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "minus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "mirror-standing",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "moments",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "moon-with-stars",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "moon",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "mouse-button-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "mouse-button-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "mouse-button-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "mouse-scrollwheel",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "music-note",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "nebula",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "necklace",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "nexus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "nine-dots-grid",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ninja",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "nose",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "octogon",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "page",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "paint-brush",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "paint-bucket",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pants-2d-text",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pants",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "paper-airplane",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "paragraph",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "parrot",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pause-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pause-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "peanut",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pencil-square",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pencil",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-arrow-from-bottom-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-check",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-circle-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-climbing",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-clock",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-crouching",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-falling",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-graduate",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-jumping",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-magnifying-glass",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-photo-camera",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-play-clock",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-play",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-racing",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-rectangle-horizontal-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-running",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-standing-arrow-reverse",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-standing-dual-arrows-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-standing-gear",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-standing",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-swimming",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-teleport",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-trash-can",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-walking-dual-chevrons-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-walking",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person-with-smaller-person",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "person",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "phone-arrow-diagonal-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "phone-arrow-diagonal-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "phone-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "phone-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "phone-triangle-exclamation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "phone-volume",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "phone-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "phone",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "photo-camera-face-lightning-bolt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "photo-camera-face",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "photo-camera-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "photo-camera",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "picture-in-picture",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pig",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pin-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pin",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pistachio",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "play-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "play-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "play-xlarge",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "playstation-circle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "playstation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "plus-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "plus-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "premium",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-circle-pressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-circle-unpressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-circle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-dpad-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-dpad-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-dpad-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-dpad-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-dpad",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-l1",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-l2",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-l3",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-r1",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-r2",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-r3",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-square-pressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-square-unpressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-square",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-stick-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-stick-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-triagle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-triangle-pressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-triangle-unpressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-x-pressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-x-unpressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps4-options",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps4-share",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps4-touchpad",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps5-options",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps5-share",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ps5-touchpad",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "pumpkin",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "purse",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "quotation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "react",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-cursor",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-line-divider",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-list-pencil",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-list",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-numbers-counting",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-person-with-three-horizontal-lines",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-play-stacked",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-right-pane-chevron-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-right-pane-chevron-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-two-chevrons-fill-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-two-chevrons-fill-y",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-two-chevrons-fit-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-two-chevrons-fit-y",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-two-chevrons-x-axis",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rectangle-two-chevrons-y-axis",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ro-gro",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "roblox-classic",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "roblox-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "robux",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rosette-seven-point",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "rosette-ten-point",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "ruler",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "sesame-seeds",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "seven-point-rosette",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shield-check",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shield-lock",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shirt-2d-text",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shirt-pants",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shirt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shoe-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shoe-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shopping-basket-check",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shopping-basket",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shopping-cart",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shorts",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "shrimp",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "sidebar-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "sidebar",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "signal-exclamation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "six-dots-two-column-grid",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-end-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-end-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-next-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-next-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-previous-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-previous-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-start-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-start-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-to-first-frame-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-to-first-frame-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-to-last-frame-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "skip-to-last-frame-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "slack",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "small-square-over-dashed-large-square",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "smartphone-portrait",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "speaker-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "speaker-triangle-exclamation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "speaker-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "speaker",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "speech-bubble-align-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "speech-bubble-align-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "speech-bubble-exclamation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "speech-bubble-round",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "speedometer",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-arrow-rotate-bottom-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-arrow-rotate-bottom-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-arrow-rotate-top-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-arrow-rotate-top-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-bar-graph",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-bone",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-books",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-check",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-clipping-circle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-code",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-corner-line-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-corner-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-dashed-person-standing",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-dots-increasing-size",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-dual-arrows-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-dual-arrows-to-corner",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-face-emoji",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-face-sound",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-face-waving-hand",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-face-winking",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-minus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-person",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-text-alt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-text-esc",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-text-fix-width",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-text-ip",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-text-l",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-text-r",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-thick-line-bottom",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-thick-line-frame",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-thick-line-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-thick-line-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-thick-line-top",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-two-parallel-thick-lines-left-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square-two-parallel-thick-lines-top-bottom",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "square",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "squares-grid-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "squares-grid-qr",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stackable-check",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stackable-exclamation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stackable-i",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stackable-star",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stackable-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stacked-squares-arrow-down-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stacked-squares-arrow-up-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stacked-squares-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "star-three-vertical-bars",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "star",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stop-large",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "stop-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "studio",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "sun",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "sweater",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "sword",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tag-arrow-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tag-sparkle-arrow-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tag-sparkle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tag",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "teletype",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tencent-qq",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-b-bold",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-box-microphone",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-ff-farm",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-g-arrow-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-h-humane",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-h-subscript-1",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-h-subscript-2",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-h-subscript-3",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-hl-halal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-i-italic",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-in-balance",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-lc-local",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-o-organic",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-s-seafood",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-s-strikethrough",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-sd-supplier-diversity",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-t-serif",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-u-underline",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-uppercase-a-lowercase-a",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-v-vegetarian",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-vg-vegan",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-x-subscript-2",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "text-x-superscript-2",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-horizontal-chevron-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-horizontal-narrowing",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-horizontal-triangles-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-vertical-triangles-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-x-aligned-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-x-aligned-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-x-aligned-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-y-aligned-bottom",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-y-aligned-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-bars-y-aligned-top",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-box-flowchart",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-chevrons-enlarging-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-chevrons-enlarging-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-dots-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-dots-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-horizontal-bars-wrapping-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-people",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-ring-note",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-sliders-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-small-squares",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "three-stacked-squares-tilted",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "thumb-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "thumb-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tik-tok",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tilt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "toggle-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "toggle-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "torso",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "trash-can",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "triangle-exclamation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "triangle",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "triple-chevron-large-condense-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "triple-chevron-large-condensed-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "trophy",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tshirt-2d-text",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tshirt-dual-arrows",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tshirt-play",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "tshirt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "twitch",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "twitter",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-branch-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-down-and-up-to-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-down-and-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-from-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-left-and-right-to-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-left-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-loop-clockwise-1",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-loop-clockwise-infinity",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-loop-clockwise",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-spin-clockwise-plus",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-spin-clockwise",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-switch-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-arrows-to-center",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-bars-x-aligned-center-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-bars-x-aligned-left-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-bars-x-aligned-right-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-bars-y-aligned-bottom-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-bars-y-aligned-center-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-bars-y-aligned-top-to-line",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-carets-bar-horizontal-flip",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-carets-bar-vertical-flip",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-controllers-curved-arrow-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-folders",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-horizontal-bars-dot",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-location-pins-connecting-arrow",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-makeup-brushes",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-people-speech-bubble",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-people",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-rulers-cursor",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-sliders-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-sliders-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-speech-bubbles",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-squares-arrow-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-squares-arrow-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-stacked-squares-code",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-stacked-squares",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-switches-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-vertical-bars-dot",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "two-vertical-bars-text-auto-width",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "verified-backplate",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "verified-check",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "verified-mono",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "video-camera-arrow-to-bottom-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "video-camera-arrow-to-top-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "video-camera-slash",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "video-camera-triangle-exclamation",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "video-camera-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "video-camera",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "wallet",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "we-chat",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "whatsapp",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "wheat",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "wifi-signal-fair",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "wifi-signal-good",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "wifi-signal-poor",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "windows-app-close",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "windows-app-fullscreen",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "windows-app-minimize",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "windows-app-restore",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "x-small",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "x",
+      "advance": 2048,
+      "ligature": false,
+      "char": "x",
+      "empty": false
+    },
+    {
+      "name": "xbox-a-pressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-a-unpressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-a",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-b-pressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-b-unpressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-b",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-dpad-down",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-dpad-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-dpad-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-dpad-up",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-dpad",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-lb",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-lt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-menu",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-rb",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-rt",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-stick-left-directional",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-stick-left-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-stick-left-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-stick-left",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-stick-right-directional",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-stick-right-horizontal",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-stick-right-vertical",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-stick-right",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-view",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-x-pressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-x-unpressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-x",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-y-pressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-y-unpressed",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox-y",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xbox",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "xr-headset",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "youtube",
+      "advance": 2048,
+      "ligature": true,
+      "char": "",
+      "empty": false
+    },
+    {
+      "name": "3",
+      "advance": 0,
+      "ligature": false,
+      "char": "3",
+      "empty": true
+    },
+    {
+      "name": "d",
+      "advance": 0,
+      "ligature": false,
+      "char": "d",
+      "empty": true
+    },
+    {
+      "name": "-",
+      "advance": 0,
+      "ligature": false,
+      "char": "-",
+      "empty": true
+    },
+    {
+      "name": "c",
+      "advance": 0,
+      "ligature": false,
+      "char": "c",
+      "empty": true
+    },
+    {
+      "name": "u",
+      "advance": 0,
+      "ligature": false,
+      "char": "u",
+      "empty": true
+    },
+    {
+      "name": "b",
+      "advance": 0,
+      "ligature": false,
+      "char": "b",
+      "empty": true
+    },
+    {
+      "name": "e",
+      "advance": 0,
+      "ligature": false,
+      "char": "e",
+      "empty": true
+    },
+    {
+      "name": "a",
+      "advance": 0,
+      "ligature": false,
+      "char": "a",
+      "empty": true
+    },
+    {
+      "name": "r",
+      "advance": 0,
+      "ligature": false,
+      "char": "r",
+      "empty": true
+    },
+    {
+      "name": "o",
+      "advance": 0,
+      "ligature": false,
+      "char": "o",
+      "empty": true
+    },
+    {
+      "name": "w",
+      "advance": 0,
+      "ligature": false,
+      "char": "w",
+      "empty": true
+    },
+    {
+      "name": "l",
+      "advance": 0,
+      "ligature": false,
+      "char": "l",
+      "empty": true
+    },
+    {
+      "name": "f",
+      "advance": 0,
+      "ligature": false,
+      "char": "f",
+      "empty": true
+    },
+    {
+      "name": "t",
+      "advance": 0,
+      "ligature": false,
+      "char": "t",
+      "empty": true
+    },
+    {
+      "name": "5",
+      "advance": 0,
+      "ligature": false,
+      "char": "5",
+      "empty": true
+    },
+    {
+      "name": "g",
+      "advance": 0,
+      "ligature": false,
+      "char": "g",
+      "empty": true
+    },
+    {
+      "name": "s",
+      "advance": 0,
+      "ligature": false,
+      "char": "s",
+      "empty": true
+    },
+    {
+      "name": "i",
+      "advance": 0,
+      "ligature": false,
+      "char": "i",
+      "empty": true
+    },
+    {
+      "name": "n",
+      "advance": 0,
+      "ligature": false,
+      "char": "n",
+      "empty": true
+    },
+    {
+      "name": "p",
+      "advance": 0,
+      "ligature": false,
+      "char": "p",
+      "empty": true
+    },
+    {
+      "name": "m",
+      "advance": 0,
+      "ligature": false,
+      "char": "m",
+      "empty": true
+    },
+    {
+      "name": "z",
+      "advance": 0,
+      "ligature": false,
+      "char": "z",
+      "empty": true
+    },
+    {
+      "name": "h",
+      "advance": 0,
+      "ligature": false,
+      "char": "h",
+      "empty": true
+    },
+    {
+      "name": "v",
+      "advance": 0,
+      "ligature": false,
+      "char": "v",
+      "empty": true
+    },
+    {
+      "name": "k",
+      "advance": 0,
+      "ligature": false,
+      "char": "k",
+      "empty": true
+    },
+    {
+      "name": "1",
+      "advance": 0,
+      "ligature": false,
+      "char": "1",
+      "empty": true
+    },
+    {
+      "name": "0",
+      "advance": 0,
+      "ligature": false,
+      "char": "0",
+      "empty": true
+    },
+    {
+      "name": "q",
+      "advance": 0,
+      "ligature": false,
+      "char": "q",
+      "empty": true
+    },
+    {
+      "name": "y",
+      "advance": 0,
+      "ligature": false,
+      "char": "y",
+      "empty": true
+    },
+    {
+      "name": "j",
+      "advance": 0,
+      "ligature": false,
+      "char": "j",
+      "empty": true
+    },
+    {
+      "name": "2",
+      "advance": 0,
+      "ligature": false,
+      "char": "2",
+      "empty": true
+    },
+    {
+      "name": "4",
+      "advance": 0,
+      "ligature": false,
+      "char": "4",
+      "empty": true
+    }
+  ]
+}
