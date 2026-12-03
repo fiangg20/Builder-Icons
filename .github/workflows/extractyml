@@ -1,0 +1,207 @@
+name: Extract BuilderIcons glyphs
+
+# Extracts every ligature/glyph from BuilderIcons-Filled.ttf and BuilderIcons-Regular.ttf
+# and commits the result to the raw/ folder on the main branch.
+# Run it from the Actions tab (Run workflow). It also re-runs when a .ttf changes.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "fonts/**/*.ttf"
+      - ".github/workflows/extract-glyphs.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: extract-glyphs
+  cancel-in-progress: false
+
+env:
+  FONT_DIR: fonts/ExtraContent/LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/Font
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install fontTools
+        run: pip install fonttools
+
+      - name: Extract ligatures and glyphs into raw/
+        run: |
+          rm -rf raw
+          python - raw \
+            "filled=$FONT_DIR/BuilderIcons-Filled.ttf" \
+            "regular=$FONT_DIR/BuilderIcons-Regular.ttf" <<'PY'
+          """Extract every ligature and glyph from the BuilderIcons fonts.
+
+          For each font it writes, under <out>/<style>/:
+            svg/<name>.svg   one SVG per glyph (outline only, y axis flipped for SVG)
+            icons.json       every icon: name, the text that triggers it (ligature), codepoints
+            glyphs.json      every glyph in the font, with advance width and ligature flag
+            names.txt        icon names, one per line (what you put in a TextLabel)
+
+          Usage: extract_glyphs.py <out_dir> <style>=<font.ttf> [<style>=<font.ttf> ...]
+          """
+          import json
+          import re
+          import sys
+          from pathlib import Path
+
+          from fontTools.pens.svgPathPen import SVGPathPen
+          from fontTools.pens.transformPen import TransformPen
+          from fontTools.ttLib import TTFont
+
+
+          def safe_name(name: str) -> str:
+              return re.sub(r"[^A-Za-z0-9._-]", "_", name)
+
+
+          def ligature_subtables(font):
+              """Yield every GSUB type 4 (ligature) subtable, unwrapping extension lookups."""
+              if "GSUB" not in font:
+                  return
+              for lookup in font["GSUB"].table.LookupList.Lookup:
+                  for sub in lookup.SubTable:
+                      if lookup.LookupType == 7:  # extension wrapper
+                          sub = sub.ExtSubTable
+                      if getattr(sub, "LookupType", lookup.LookupType) == 4 or hasattr(sub, "ligatures"):
+                          yield sub
+
+
+          def glyph_to_char(font):
+              """Map glyph name -> single character, preferring the lowest codepoint."""
+              result = {}
+              for cp, gname in sorted(font.getBestCmap().items()):
+                  result.setdefault(gname, chr(cp))
+              return result
+
+
+          def extract(style: str, path: Path, out_root: Path) -> None:
+              font = TTFont(path)
+              order = font.getGlyphOrder()
+              glyph_set = font.getGlyphSet()
+              char_of = glyph_to_char(font)
+              upem = font["head"].unitsPerEm
+              ascent = font["hhea"].ascent
+              descent = font["hhea"].descent
+              height = ascent - descent
+
+              # ligatures: glyph name -> list of trigger strings
+              ligatures = {}
+              for sub in ligature_subtables(font):
+                  for first, ligs in sub.ligatures.items():
+                      for lig in ligs:
+                          seq = [first] + list(lig.Component)
+                          if not all(g in char_of for g in seq):
+                              continue  # sequence uses glyphs that have no character
+                          text = "".join(char_of[g] for g in seq)
+                          ligatures.setdefault(lig.LigGlyph, []).append(text)
+
+              out = out_root / style
+              svg_dir = out / "svg"
+              svg_dir.mkdir(parents=True, exist_ok=True)
+
+              glyphs, icons = [], []
+              for gname in order:
+                  glyph = glyph_set[gname]
+                  pen = SVGPathPen(glyph_set)
+                  # flip y so the baseline sits at `ascent` inside the viewBox
+                  glyph.draw(TransformPen(pen, (1, 0, 0, -1, 0, ascent)))
+                  d = pen.getCommands()
+                  width = glyph.width
+                  texts = ligatures.get(gname, [])
+                  is_ligature = bool(texts)
+                  if not texts and d and gname in char_of:
+                      # a drawn glyph typed as a single character (e.g. the "x" icon)
+                      texts = [char_of[gname]]
+
+                  glyphs.append(
+                      {
+                          "name": gname,
+                          "advance": width,
+                          "ligature": is_ligature,
+                          "char": char_of.get(gname),
+                          "empty": not d,
+                      }
+                  )
+                  if texts:
+                      icons.append(
+                          {
+                              "name": gname,
+                              "text": texts[0],
+                              "aliases": texts[1:],
+                              "codepoints": [ord(c) for c in texts[0]],
+                          }
+                      )
+                  if d:
+                      svg = (
+                          f'<svg xmlns="http://www.w3.org/2000/svg" '
+                          f'viewBox="0 0 {width} {height}" width="{width}" height="{height}">'
+                          f'<path d="{d}"/></svg>\n'
+                      )
+                      (svg_dir / f"{safe_name(gname)}.svg").write_text(svg, encoding="utf-8")
+
+              icons.sort(key=lambda i: i["name"])
+              (out / "icons.json").write_text(
+                  json.dumps(
+                      {"font": font["name"].getDebugName(4), "unitsPerEm": upem, "count": len(icons), "icons": icons},
+                      indent=2,
+                      ensure_ascii=False,
+                  )
+                  + "\n",
+                  encoding="utf-8",
+              )
+              (out / "glyphs.json").write_text(
+                  json.dumps({"font": font["name"].getDebugName(4), "count": len(glyphs), "glyphs": glyphs}, indent=2, ensure_ascii=False)
+                  + "\n",
+                  encoding="utf-8",
+              )
+              (out / "names.txt").write_text("".join(i["name"] + "\n" for i in icons), encoding="utf-8")
+
+              n_svg = len(list(svg_dir.glob("*.svg")))
+              print(f"{style}: {len(glyphs)} glyphs, {len(icons)} icons, {n_svg} svg files")
+
+
+          def main() -> int:
+              if len(sys.argv) < 3:
+                  print(__doc__)
+                  return 2
+              out_root = Path(sys.argv[1])
+              for arg in sys.argv[2:]:
+                  style, _, font_path = arg.partition("=")
+                  if not font_path:
+                      print(f"bad argument {arg!r}, expected style=path.ttf")
+                      return 2
+                  extract(style, Path(font_path), out_root)
+              return 0
+
+
+          if __name__ == "__main__":
+              sys.exit(main())
+          PY
+
+      - name: Commit and push raw/ to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A raw
+          if git diff --cached --quiet; then
+            echo "raw/ is already up to date"
+            exit 0
+          fi
+          git commit -m "Update extracted glyphs in raw/"
+          git pull --rebase origin main
+          git push origin HEAD:main
