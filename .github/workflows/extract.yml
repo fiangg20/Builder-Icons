@@ -1,11 +1,19 @@
 name: Extract BuilderIcons glyphs
 
-# Extracts every ligature/glyph from BuilderIcons-Filled.ttf and BuilderIcons-Regular.ttf
-# and commits the result to the raw/ folder on the main branch.
+# Extracts every ligature/glyph from BuilderIcons-Filled.ttf and BuilderIcons-Regular.ttf,
+# renders each one as a high-resolution transparent PNG, and commits the result to the
+# raw/ folder on the main branch.
 # Run it from the Actions tab (Run workflow). It also re-runs when a .ttf changes.
 
 on:
   workflow_dispatch:
+    inputs:
+      size:
+        description: "PNG width and height in pixels"
+        default: "256"
+      color:
+        description: "Icon colour (#hex or a colour name)"
+        default: "#FFFFFF"
   push:
     branches: [main]
     paths:
@@ -36,10 +44,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install fontTools
-        run: pip install fonttools
+      - name: Install fontTools and the SVG rasterizer
+        run: |
+          pip install fonttools
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin
 
-      - name: Extract ligatures and glyphs into raw/
+      - name: Extract ligatures and glyphs into raw/ as PNG
+        env:
+          SIZE: ${{ inputs.size || '2048' }}
+          COLOR: ${{ inputs.color || '#000000' }}
         run: |
           rm -rf raw
           python - raw \
@@ -48,21 +62,45 @@ jobs:
           """Extract every ligature and glyph from the BuilderIcons fonts.
 
           For each font it writes, under <out>/<style>/:
-            svg/<name>.svg   one SVG per glyph (outline only, y axis flipped for SVG)
+            png/<name>.png   one high-resolution transparent PNG per glyph (SIZE x SIZE)
             icons.json       every icon: name, the text that triggers it (ligature), codepoints
             glyphs.json      every glyph in the font, with advance width and ligature flag
             names.txt        icon names, one per line (what you put in a TextLabel)
 
+          Environment: SIZE  PNG width/height in pixels (default 2048)
+                       COLOR icon colour, #hex or a name (default #000000)
+          Needs rsvg-convert (apt: librsvg2-bin).
+
           Usage: extract_glyphs.py <out_dir> <style>=<font.ttf> [<style>=<font.ttf> ...]
           """
           import json
+          import os
           import re
+          import subprocess
           import sys
           from pathlib import Path
 
           from fontTools.pens.svgPathPen import SVGPathPen
           from fontTools.pens.transformPen import TransformPen
           from fontTools.ttLib import TTFont
+
+
+          SIZE = int(os.environ.get("SIZE") or 2048)
+          COLOR = os.environ.get("COLOR") or "#000000"
+          if not re.fullmatch(r"#[0-9A-Fa-f]{3,8}|[A-Za-z]+", COLOR):
+              sys.exit(f"invalid COLOR {COLOR!r}")
+          if not 16 <= SIZE <= 8192:
+              sys.exit(f"SIZE {SIZE} out of range (16-8192)")
+
+
+          def render_png(svg: str) -> bytes:
+              """Rasterize an SVG string to PNG bytes with rsvg-convert (transparent background)."""
+              return subprocess.run(
+                  ["rsvg-convert", "-f", "png", "-w", str(SIZE), "-h", str(SIZE)],
+                  input=svg.encode("utf-8"),
+                  capture_output=True,
+                  check=True,
+              ).stdout
 
 
           def safe_name(name: str) -> str:
@@ -111,8 +149,8 @@ jobs:
                           ligatures.setdefault(lig.LigGlyph, []).append(text)
 
               out = out_root / style
-              svg_dir = out / "svg"
-              svg_dir.mkdir(parents=True, exist_ok=True)
+              png_dir = out / "png"
+              png_dir.mkdir(parents=True, exist_ok=True)
 
               glyphs, icons = [], []
               for gname in order:
@@ -150,9 +188,9 @@ jobs:
                       svg = (
                           f'<svg xmlns="http://www.w3.org/2000/svg" '
                           f'viewBox="0 0 {width} {height}" width="{width}" height="{height}">'
-                          f'<path d="{d}"/></svg>\n'
+                          f'<path fill="{COLOR}" d="{d}"/></svg>'
                       )
-                      (svg_dir / f"{safe_name(gname)}.svg").write_text(svg, encoding="utf-8")
+                      (png_dir / f"{safe_name(gname)}.png").write_bytes(render_png(svg))
 
               icons.sort(key=lambda i: i["name"])
               (out / "icons.json").write_text(
@@ -171,8 +209,8 @@ jobs:
               )
               (out / "names.txt").write_text("".join(i["name"] + "\n" for i in icons), encoding="utf-8")
 
-              n_svg = len(list(svg_dir.glob("*.svg")))
-              print(f"{style}: {len(glyphs)} glyphs, {len(icons)} icons, {n_svg} svg files")
+              n_png = len(list(png_dir.glob("*.png")))
+              print(f"{style}: {len(glyphs)} glyphs, {len(icons)} icons, {n_png} png files ({SIZE}px)")
 
 
           def main() -> int:
@@ -202,6 +240,6 @@ jobs:
             echo "raw/ is already up to date"
             exit 0
           fi
-          git commit -m "Update extracted glyphs in raw/"
+          git commit -m "Update extracted glyphs in raw/ (PNG)"
           git pull --rebase origin main
           git push origin HEAD:main
